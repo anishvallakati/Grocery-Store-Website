@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Organic Store</title>
+    <link rel="icon" href="./images/favicon.PNG" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="/" class="logo"><i class="fa-solid fa-basket-shopping"></i> Grocery</a>
+      
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#review">Review</a>
+        <a href="#blogs">Blogs</a>
+      </nav>
+
+      <div class="icons">
+        <div class="fa fa-bars" id="menu-btn"></div>
+        <div class="fa fa-search" id="search-btn"></div>
+        <div class="fa fa-shopping-cart" id="cart-btn"></div>
+        <div class="fa fa-user" id="login-btn"></div>
+      </div>
+
+      <form class="search-form">
+        <input type="search" id="search-box" placeholder="Search here..." />
+        <label for="search-box" class="fa fa-search"></label>
+      </form>
+
+      <div class="shopping-cart">
+        <div id="cart-items-container"></div>
+        <div class="total" id="cart-total">Total: ₹0.00</div>
+        <button class="btn" id="checkout-btn">Checkout</button>
+      </div>
+
+      <form class="login-form" id="login-form">
+        <h1>Login Now</h1>
+        <input type="email" placeholder="Your email" class="box" id="login-email" required />
+        <input type="password" placeholder="Your password" class="box" id="login-password" required />
+        <p id="login-msg" class="login-message"></p>
+        <input type="submit" value="Login Now" class="btn" />
+      </form>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+      <div class="content">
+        <h1>Fresh And <span>Organic</span> Products For You</h1>
+        <p>Farm-fresh groceries delivered to your doorstep</p>
+        <a href="#products" class="btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <h1 class="heading">Our <span>Features</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="./images/feature-img-1.png" alt="Healthy Harvest" loading="lazy" />
+          <h3>Healthy Harvest at Your Doorstep</h3>
+          <p class="short-text">Enjoy farm-fresh fruits and vegetables, delivered straight from local growers.</p>
+          <p class="full-text">We partner with organic farmers who hand-pick the freshest produce daily. Each item is packed with care and delivered with minimal carbon footprint.</p>
+          <button class="btn feature-read-btn">Read More</button>
+        </div>
+
+        <div class="box">
+          <img src="./images/feature-img-2.png" alt="Speedy Delivery" loading="lazy" />
+          <h3>Speedy Delivery, Always on Time</h3>
+          <p class="short-text">Get your groceries delivered within minutes of ordering.</p>
+          <p class="full-text">Our delivery network is optimized for speed and reliability. Whether it's morning essentials or last-minute ingredients, your order reaches you fresh and fast.</p>
+          <button class="btn feature-read-btn">Read More</button>
+        </div>
+
+        <div class="box">
+          <img src="./images/feature-img-3.png" alt="Secure Payments" loading="lazy" />
+          <h3>Secure & Convenient Payments</h3>
+          <p class="short-text">Pay with your preferred method—card, UPI, or wallet.</p>
+          <p class="full-text">Enjoy seamless transactions powered by secure encryption. We ensure your data and money are protected with top-tier security standards.</p>
+          <button class="btn feature-read-btn">Read More</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+      <h1 class="heading">Our <span>Products</span></h1>
+      <div id="products-grid" class="product-slider swiper">
+        <div class="swiper-wrapper">
+          <!-- Products will be loaded by JavaScript -->
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="review" id="review">
+      <h1 class="heading">Customer's <span>Reviews</span></h1>
+      <div id="review-slider" class="review-slider swiper">
+        <div class="swiper-wrapper">
+          <!-- Reviews will be loaded by JavaScript -->
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Blogs Section -->
+    <section class="blogs" id="blogs">
+      <h1 class="heading">Our <span>Blogs</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="./images/blog-1.jpg" alt="Radish Superfood" loading="lazy" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa fa-user"></i> Rahul Sharma</a>
+              <a href="#"><i class="fa fa-calendar"></i> 1st April, 2023</a>
+            </div>
+            <h3>Radish: The Underrated Superfood</h3>
+            <p class="short-text">Radishes are packed with antioxidants and help cleanse the liver.</p>
+            <p class="full-text">They're rich in fiber, vitamin C, and minerals that support digestion and heart health. Learn how to grow, harvest, and enjoy them in your meals!</p>
+            <button class="btn read-more-btn">Read More</button>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./images/blog-2.jpg" alt="Fresh Vegetables" loading="lazy" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa fa-user"></i> Sneha Raj</a>
+              <a href="#"><i class="fa fa-calendar"></i> 7th Aug, 2023</a>
+            </div>
+            <h3>Why Fresh Vegetables Matter</h3>
+            <p class="short-text">Discover how farm-fresh veggies retain more nutrients.</p>
+            <p class="full-text">Fresh vegetables contain more vitamins and minerals than processed foods. Eating seasonal produce supports local farmers and keeps you healthier.</p>
+            <button class="btn read-more-btn">Read More</button>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./images/blog-3.jpg" alt="Veggie Basket" loading="lazy" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa fa-user"></i> Aarav Mehta</a>
+              <a href="#"><i class="fa fa-calendar"></i> 21st May, 2024</a>
+            </div>
+            <h3>Build Your Perfect Veggie Basket</h3>
+            <p class="short-text">Get started with building a weekly produce box tailored to your diet.</p>
+            <p class="full-text">Mix colorful vegetables to ensure a balance of nutrients. Combine leafy greens, root veggies, and citrus fruits to create a perfect, budget-friendly basket.</p>
+            <button class="btn read-more-btn">Read More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="box-container">
+        <div class="box">
+          <h3>Groco <i class="fa fa-shopping-basket"></i></h3>
+          <p>Follow us on social media</p>
+          <div class="share">
+            <a href="#" class="fab fa-facebook-f" aria-label="Facebook"></a>
+            <a href="#" class="fab fa-twitter" aria-label="Twitter"></a>
+            <a href="#" class="fab fa-instagram" aria-label="Instagram"></a>
+            <a href="#" class="fab fa-linkedin" aria-label="LinkedIn"></a>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>Contact Info</h3>
+          <a class="links"><i class="fa fa-phone"></i> +91 7601053616</a>
+          <a class="links"><i class="fa fa-envelope"></i> anish@gmail.com</a>
+          <a class="links"><i class="fa fa-map-marker"></i> Telangana, India</a>
+        </div>
+
+        <div class="box">
+          <h3>Quick Links</h3>
+          <a href="#home" class="links"><i class="fa fa-arrow-right"></i> Home</a>
+          <a href="#products" class="links"><i class="fa fa-arrow-right"></i> Products</a>
+          <a href="#features" class="links"><i class="fa fa-arrow-right"></i> Features</a>
+        </div>
+
+        <div class="box">
+          <h3>Newsletter</h3>
+          <p>Subscribe For Latest Updates</p>
+          <form id="subscribe-form">
+            <input type="email" name="email" placeholder="Your email" class="email" required />
+            <input type="submit" value="Subscribe" class="btn" />
+          </form>
+          <img src="./images/payment.png" class="payment-img" alt="Payment Methods" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="credit">Created By <span>Anish Vallakati</span> | All Rights Reserved</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
